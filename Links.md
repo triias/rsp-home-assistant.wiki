@@ -10,3 +10,6 @@ help:
 
 - aft auf rsp
    http://gettingstartedwithraspberrypi.tumblr.com/post/24398167109/file-sharing-with-afp-and-auto-discovery-with
+
+Alles mögliche:
+- http://gettingstartedwithraspberrypi.tumblr.com/
