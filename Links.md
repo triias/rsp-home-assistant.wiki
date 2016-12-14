@@ -7,3 +7,6 @@
 help:
 - One-timer-installer fails on Raspberry Pi 3
    https://community.home-assistant.io/t/one-timer-installer-fails-on-raspberry-pi-3/7470/1
+
+- aft auf rsp
+   http://gettingstartedwithraspberrypi.tumblr.com/post/24398167109/file-sharing-with-afp-and-auto-discovery-with
