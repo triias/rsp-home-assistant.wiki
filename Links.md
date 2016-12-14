@@ -2,7 +2,7 @@
   https://home-assistant.io/getting-started/installation-raspberry-pi-all-in-one/
 
 - installation per image
-   https://www.youtube.com/watch?v=iIz6XqDwHEk
+   https://home-assistant.io/blog/2016/10/01/we-have-raspberry-image-now/
 
 help:
 - One-timer-installer fails on Raspberry Pi 3
